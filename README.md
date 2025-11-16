@@ -1,7 +1,7 @@
 <h2>Hi I am Ziad👷</h2>
 <p align="center" >
 <img src="https://res.cloudinary.com/dzu8kut0w/image/upload/v1763289970/Logo_cbzeyx.png" alt="5 years">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=32&pause=1000&color=0448F7&width=435&lines=Fresh-graduate+mechanical+engineer;Junior+full-stack+developer" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=32&pause=1000&color=F70C0C&width=435&lines=Fresh-graduate+mechanical+engineer;Junior+full-stack+developer" alt="Typing SVG" /></a>
 </p>
 <div>
 <h3>Tech stalk</h3>
@@ -10,11 +10,9 @@
 <img src="https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A" alt="tech stalk">
 <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=ffffff" alt="tech stalk">
 <img alt="Static Badge" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white">
-<img alt="Static Badge" src="https://img.shields.io/badge/-React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white
-">
+<img alt="Static Badge" src="https://img.shields.io/badge/-React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white">
 <img alt="Static Badge" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white">
-<img alt="Static Badge" src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white
-">
+<img alt="Static Badge" src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
 <img src="https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff" alt="tech stalk">
 <img src="https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3" alt="tech stalk">
 <img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=Bootstrap" alt="tech stalk">
