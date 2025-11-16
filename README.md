@@ -4,7 +4,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=32&pause=1000&color=F70C0C&width=435&lines=Fresh-graduate+mechanical+engineer;Junior+full-stack+developer" alt="Typing SVG" /></a>
 </p>
 <div>
-<h3>Tech stalk</h3>
+<h3>Tech stack</h3>
 <hr style="transform:translateY(-20px)">
 <div style="transform:translateY(-30px)">
 <img src="https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A" alt="tech stalk">
